@@ -40,7 +40,10 @@ overrides:
   'postcss@^8': ^8.5.18
   'picomatch@^4': ^4.0.4
   'source-map-js@^1': ^1.2.2
-  'ws@^8': ^8.21.0
+  'ws@^8': ^8.23.0
+  # Dev-tooling CVEs (OSV scan, 2026-12-10). cross-spawn via eslint/cross-env/mocha (Windows
+  # command injection, GHSA-ghv9-86vm-4v8m and others); ws via jsdom (GHSA-37g9-w4hg-h9qr).
+  'cross-spawn@^7': ^7.1.1
   diff@^7: ^8.0.3
   '@microsoft/api-extractor': ^7.58.7
   jquery@^3: ^3.7.1
